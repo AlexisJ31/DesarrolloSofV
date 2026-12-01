@@ -1,2 +1,19 @@
-El diseño de la aplicación fue diseñado en figma y esta en el siguiente link:
+ETAPA 2 - DISEÑO Y PROTOTIPO
+
+Diseño en Figma:
 https://www.figma.com/design/s4yMEUod8oPb7B2mEIH1wF/DSV?node-id=0-1&t=qZEhMG0ICBs6VIxv-1
+
+Prototipo disponible en las carpetas del proyecto:
+- etapa 3 implementacion de html/: páginas HTML base.
+- Proyecto_CSS/: páginas HTML, hoja de estilos compartida (styles.css), avatar.svg y la carpeta independiente js/.
+- Proyecto_CSS/js/app.js: interacciones del lado del navegador.
+
+Pantallas incluidas en el prototipo con estilos:
+- login.html: formulario de inicio de sesión.
+- registro.html: formulario de registro.
+- inicio.html: publicaciones de la comunidad, recursos descargables y ofertas destacadas.
+- perfil.html: perfil de usuario, publicaciones, habilidades e información de comunidad.
+- ofertas.html: listado de prácticas con controles de búsqueda y filtros por área, ubicación y modalidad.
+- sobre_nosotros.html: propósito e información de la comunidad.
+
+El prototipo utiliza HTML, CSS y JavaScript, incluye navegación entre las pantallas principales y reglas CSS adaptables. JavaScript añade interacciones y almacenamiento local en el navegador para las publicaciones; no incluye backend, por lo que la autenticación y la sincronización de datos entre usuarios aún no están disponibles.
