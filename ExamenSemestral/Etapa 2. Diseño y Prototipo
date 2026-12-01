@@ -17,4 +17,4 @@ Pantallas incluidas en el prototipo con estilos:
 - ofertas.html: listado de prácticas con controles de búsqueda y filtros por área, ubicación y modalidad.
 - sobre_nosotros.html: propósito e información de la comunidad.
 
-El prototipo utiliza HTML, CSS y JavaScript, incluye navegación entre las pantallas principales y reglas CSS adaptables. La capa database.js simula tablas de usuarios, publicaciones, comentarios y likes sobre localStorage, por lo que los datos persisten solo en el navegador donde se crearon. Es una simulación para el prototipo: no sustituye un servidor ni una base de datos real compartida.
+El prototipo utiliza HTML, CSS y JavaScript, incluye navegación entre las pantallas principales y reglas CSS adaptables. La capa database.js simula tablas locales de usuarios, publicaciones, comentarios, likes, reportes y postulaciones; app.js conecta el registro, el inicio y cierre de sesión, la recuperación local de contraseña, el editor de perfil, los filtros y los adjuntos. Los datos se guardan solo en el navegador donde se crearon: es una demostración de persistencia, no un servidor ni una base compartida entre visitantes.

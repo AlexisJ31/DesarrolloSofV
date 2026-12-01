@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio - Comunidad de Práctica</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="js/database.js" defer></script>
-    <script src="js/app.js" defer></script>
+    <script src="js/database.js?v=6" defer></script>
+    <script src="js/app.js?v=6" defer></script>
 </head>
 <body class="pagina-interna pagina-inicio">
     <!-- Barra de navegación superior -->
@@ -47,7 +47,7 @@
 
     <div class="distribucion" style="display: flex;">
         <!-- Barra lateral izquierda -->
-        <aside class="menu-lateral">
+        <aside class="menu-lateral" aria-label="Navegación principal">
             <nav>
                 <ul>
                     <li>
@@ -85,14 +85,14 @@
                 <form action="#" method="POST">
                     <div>
                         <img src="avatar.svg" alt="Avatar de usuario">
-                        <input type="text" placeholder="¿Qué quieres compartir con la comunidad?">
+                        <input id="post-content" type="text" aria-label="¿Qué quieres compartir con la comunidad?" placeholder="¿Qué quieres compartir con la comunidad?">
                     </div>
                     <hr>
                     <div>
                         <div>
-                            <button type="button">Publicación</button>
-                            <button type="button">Imagen</button>
-                            <button type="button">Recurso</button>
+                            <button type="button" data-post-type="text" aria-pressed="true">Publicación</button>
+                            <button type="button" data-post-type="image" aria-pressed="false">Imagen</button>
+                            <button type="button" data-post-type="resource" aria-pressed="false">Recurso</button>
                         </div>
                         <button type="submit">Compartir</button>
                     </div>
@@ -140,9 +140,9 @@
                     <p>Hola a todos. He preparado esta plantilla de currículum estructurada específicamente para estudiantes universitarios que están buscando sus primeras prácticas o proyectos de investigación. Enfóquense en proyectos académicos relevantes y habilidades técnicas probadas. ¡Descárguenlo y compártanme sus dudas!</p>
                     <!-- Adjunto de archivo -->
                     <div>
-                        <span>📄 Plantilla_CV_Academico_Profesional.pdf</span>
-                        <small>PDF · 1.2 MB</small>
-                        <a href="#" download>Descargar</a>
+                        <span>📄 Plantilla_CV_Academico_Profesional.txt</span>
+                        <small>Plantilla editable</small>
+                        <a class="descargar-plantilla" href="#" download="Plantilla_CV_Academico_Profesional.txt">Descargar</a>
                     </div>
                 </div>
                 <hr>
@@ -179,7 +179,7 @@
         </main>
 
         <!-- Barra lateral derecha -->
-        <aside class="barra-derecha">
+        <aside class="barra-derecha" aria-label="Información de la comunidad">
             <!-- Ofertas destacadas -->
             <section>
                 <h2>Ofertas destacadas</h2>

@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Perfil - Comunidad de Práctica</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="js/database.js" defer></script>
-    <script src="js/app.js" defer></script>
+    <script src="js/database.js?v=6" defer></script>
+    <script src="js/app.js?v=6" defer></script>
 </head>
 <body class="pagina-interna pagina-perfil">
     <!-- Barra de navegación superior -->
@@ -43,8 +43,8 @@
 
     <div class="distribucion" style="display: flex;">
         <!-- Barra lateral izquierda -->
-        <aside class="menu-lateral">
-            <nav>
+        <aside class="menu-lateral" aria-label="Navegación principal">
+            <nav aria-label="Secciones del sitio">
                 <ul>
                     <li><a href="inicio.html">Inicio</a></li>
                     <li><a href="perfil.html">Mi perfil</a></li>
@@ -73,7 +73,7 @@
                 <!-- Columna de publicaciones/tabs -->
                 <section>
                     <!-- Tabs -->
-                    <nav>
+                    <nav aria-label="Actividad del perfil">
                         <ul>
                             <li><a href="#">Publicaciones</a></li>
                             <li><a href="#">Respuestas</a></li>
@@ -131,7 +131,7 @@
                 </section>
 
                 <!-- Columna lateral de perfil -->
-                <aside>
+                <aside aria-label="Información del perfil">
                     <!-- Sobre mí -->
                     <section>
                         <h2>Sobre mí</h2>

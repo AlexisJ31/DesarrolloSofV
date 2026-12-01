@@ -3,17 +3,21 @@
     const SESSION_KEY = 'comunidadPractica.session';
     const GUEST_KEY = 'comunidadPractica.guest';
     const LEGACY_POSTS_KEY = 'comunidadPractica.publicaciones';
-    const TABLES = ['users', 'posts', 'comments', 'likes', 'applications'];
+    const TABLES = new Set(['users', 'posts', 'comments', 'likes', 'applications', 'reports']);
 
     function createId(prefix) {
-        const value = typeof crypto !== 'undefined' && crypto.randomUUID
-            ? crypto.randomUUID()
-            : `${Date.now()}-${Math.random().toString(16).slice(2)}`;
+        let value;
+        if (typeof crypto !== 'undefined' && crypto.randomUUID) {
+            value = crypto.randomUUID();
+        } else {
+            const bytes = crypto.getRandomValues(new Uint8Array(16));
+            value = [...bytes].map((byte) => byte.toString(16).padStart(2, '0')).join('');
+        }
         return `${prefix}-${value}`;
     }
 
     function emptyDatabase() {
-        return { version: 1, users: [], posts: [], comments: [], likes: [], applications: [] };
+        return { version: 1, users: [], posts: [], comments: [], likes: [], applications: [], reports: [] };
     }
 
     function readDatabase() {
@@ -56,7 +60,7 @@
     }
 
     function getTable(database, table) {
-        if (!TABLES.includes(table)) throw new Error(`Unknown local table: ${table}`);
+        if (!TABLES.has(table)) throw new Error(`Unknown local table: ${table}`);
         return database[table];
     }
 
@@ -102,16 +106,20 @@
         },
 
         currentUser() {
-            const userId = localStorage.getItem(SESSION_KEY);
+            const userId = localStorage.getItem(SESSION_KEY) || sessionStorage.getItem(SESSION_KEY);
             return userId ? this.find('users', (user) => user.id === userId) : null;
         },
 
-        signIn(userId) {
-            localStorage.setItem(SESSION_KEY, userId);
+        signIn(userId, remember = true) {
+            const persistentStore = remember ? localStorage : sessionStorage;
+            const temporaryStore = remember ? sessionStorage : localStorage;
+            persistentStore.setItem(SESSION_KEY, userId);
+            temporaryStore.removeItem(SESSION_KEY);
         },
 
         signOut() {
             localStorage.removeItem(SESSION_KEY);
+            sessionStorage.removeItem(SESSION_KEY);
         },
 
         actorId() {

@@ -41,7 +41,7 @@ Gestion de perfiles y roles.
 6. Proporcionar navegación entre Inicio, Mi perfil, Ofertas y Sobre nosotros.
 7. Permitir consultar información institucional y el propósito de la comunidad.
 
-El prototipo incluye una capa de datos simulada en JavaScript sobre localStorage: registra e inicia sesión con cuentas de demostración, y guarda publicaciones, comentarios y likes en el navegador actual. No es un servidor ni una base de datos compartida; cada navegador conserva sus propios datos.
+El prototipo incluye una capa de datos simulada en JavaScript sobre localStorage: registra e inicia sesión con cuentas de demostración, permite recuperar la contraseña y editar el perfil, y guarda publicaciones, adjuntos, comentarios, likes, reportes y postulaciones en el navegador actual. No es un servidor ni una base de datos compartida; cada navegador conserva sus propios datos.
 
 6. Requerimientos no funcionales
 
