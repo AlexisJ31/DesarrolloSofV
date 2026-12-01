@@ -41,7 +41,7 @@ Gestion de perfiles y roles.
 6. Proporcionar navegación entre Inicio, Mi perfil, Ofertas y Sobre nosotros.
 7. Permitir consultar información institucional y el propósito de la comunidad.
 
-El prototipo incluye JavaScript para validar formularios, publicar contenido en el navegador, buscar y filtrar ofertas e interactuar con las publicaciones. La autenticación y el almacenamiento compartido entre usuarios requieren un backend.
+El prototipo incluye una capa de datos simulada en JavaScript sobre localStorage: registra e inicia sesión con cuentas de demostración, y guarda publicaciones, comentarios y likes en el navegador actual. No es un servidor ni una base de datos compartida; cada navegador conserva sus propios datos.
 
 6. Requerimientos no funcionales
 

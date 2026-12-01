@@ -285,6 +285,18 @@ ul {
     gap: 8px;
     color: #334155;
 }
+.barra-superior > div:last-child > .enlace-registro {
+    padding: 8px 11px;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.barra-superior > div:last-child > .enlace-registro:hover {
+    background-color: #1d4ed8;
+    text-decoration: none;
+}
 .barra-superior > div:last-child button {
     padding: 7px;
     border: none;

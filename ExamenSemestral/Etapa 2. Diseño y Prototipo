@@ -6,6 +6,7 @@ https://www.figma.com/design/s4yMEUod8oPb7B2mEIH1wF/DSV?node-id=0-1&t=qZEhMG0ICB
 Prototipo disponible en las carpetas del proyecto:
 - etapa 3 implementacion de html/: páginas HTML base.
 - Proyecto_CSS/: páginas HTML, hoja de estilos compartida (styles.css), avatar.svg y la carpeta independiente js/.
+- Proyecto_CSS/js/database.js: capa de datos CRUD simulada mediante localStorage.
 - Proyecto_CSS/js/app.js: interacciones del lado del navegador.
 
 Pantallas incluidas en el prototipo con estilos:
@@ -16,4 +17,4 @@ Pantallas incluidas en el prototipo con estilos:
 - ofertas.html: listado de prácticas con controles de búsqueda y filtros por área, ubicación y modalidad.
 - sobre_nosotros.html: propósito e información de la comunidad.
 
-El prototipo utiliza HTML, CSS y JavaScript, incluye navegación entre las pantallas principales y reglas CSS adaptables. JavaScript añade interacciones y almacenamiento local en el navegador para las publicaciones; no incluye backend, por lo que la autenticación y la sincronización de datos entre usuarios aún no están disponibles.
+El prototipo utiliza HTML, CSS y JavaScript, incluye navegación entre las pantallas principales y reglas CSS adaptables. La capa database.js simula tablas de usuarios, publicaciones, comentarios y likes sobre localStorage, por lo que los datos persisten solo en el navegador donde se crearon. Es una simulación para el prototipo: no sustituye un servidor ni una base de datos real compartida.
