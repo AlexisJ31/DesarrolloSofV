@@ -389,7 +389,7 @@ function initializeOfferFilters() {
         const query = normalizeText(search.value);
         const [area, location, modality] = selectors.map((select) => normalizeText(select.value));
         const areaTerms = { tec: ['tecnologia', 'desarrollo', 'soporte', 'ti', 'infraestructura'], diseno: ['diseno'] };
-        const locationTerms = { cdmx: ['ciudad de mexico'], remoto: ['remoto', 'remota'] };
+        const locationTerms = { panama: ['ciudad de panama', 'panama'], remoto: ['remoto', 'remota'] };
 
         offerCards.forEach((card) => {
             const text = normalizeText(card.textContent);
